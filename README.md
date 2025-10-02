@@ -1,18 +1,32 @@
-## Getting Started
+## Shape Library
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+> School Project - Object Oriented Programming with Java
 
-## Folder Structure
+> Created by Mycticount-X (Michael Ahlovely Stevenson)
 
-The workspace contains two folders by default, where:
+### Overview
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+This application is a simple shape library system built using Java. It demonstrates object-oriented principles and basic data management.
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+### Features
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+- **Package Structure:** The application resides in the `master` package and consists of four main classes:
+    - **Shape:** Abstract base class representing a generic shape.
+        - **Circle:** Inherits from `Shape` and represents a circle.
+        - **Rectangle:** Inherits from `Shape` and represents a rectangle.
+    - **Library:** Manages an `ArrayList` of `Circle` and `Rectangle` objects, providing supporting functions.
+    - **App:** Contains the main method to run the application.
+- **Clear Screen Functionality:** Uses `"\033[H\033[2J"` to clear the console screen for better user experience.
+- **Sample Data:** Automatically loads three default sample shape for each shape type when the application starts.
 
-## Dependency Management
+### Getting Started
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+1. Clone the repository.
+2. Open the project in your preferred Java IDE.
+3. Run the `App` class to start the application.
+
+### Notes
+
+- The application is intended for educational purposes.
+- Feel free to modify or extend the classes to add more features.
+

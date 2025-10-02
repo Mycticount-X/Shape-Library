@@ -63,9 +63,11 @@ public class App {
 
             switch (cc) {
                 case 1:
+                    ClearScreen();
                     lb.viewCircles();
                     break;
                 case 2:
+                    ClearScreen();
                     lb.viewRectangles();
                     break;
                 case 0:
@@ -94,6 +96,7 @@ public class App {
             input.nextLine();
             System.out.println("");
 
+            ClearScreen();
             switch (cc) {
                 case 1:
                     InsertShape(input, lb, 0);
@@ -255,6 +258,7 @@ public class App {
                 return;
             }
 
+            ClearScreen();
             lb.viewCircles();
             System.out.print("Enter Circle name to remove: ");
             String name = input.nextLine();
@@ -270,6 +274,7 @@ public class App {
                 return;
             }
 
+            ClearScreen();
             lb.viewRectangles();
             System.out.print("Enter Rectangle name to remove: ");
             String name = input.nextLine();
@@ -296,7 +301,7 @@ public class App {
     public static void SampleData(Library lb) {
         lb.addCircle(new Circle("Circle", 10));
         lb.addCircle(new Circle("Gasing", 20));
-        lb.addCircle(new Circle("Umbrela", 30));
+        lb.addCircle(new Circle("Umbrella", 30));
         lb.addRectangle(new Rectangle("Vehicle Plate", 10, 5));
         lb.addRectangle(new Rectangle("Wooden Box", 20, 10));
         lb.addRectangle(new Rectangle("Nutrition Block", 30, 15));
